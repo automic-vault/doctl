@@ -6,6 +6,10 @@ replaces:
 
 build: |
   case "$TAG" in
+    v2.16.0)
+      arm64_sha256=1b4c4c35f11e33c360a4349bae732e65127bbbbef2144c407974f21597ebf5b9
+      amd64_sha256=a30ac9caad2f11129226bbec71eabec89772296757ec402c5aa6dfa07e7a8c4b
+      ;;
     v2.15.1)
       arm64_sha256=15bb14232b0597f4a85fc8ef0020ebae2ed93fe9a35fb12eda06d7fe6871325f
       amd64_sha256=54ae6fdf015d28aeef93e7b9ed11492c8390436f03aab9f73a63db88d8214ec7
